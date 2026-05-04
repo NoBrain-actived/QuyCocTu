@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhật Ký Trực Quan — Hành Trình Trừu Tượng Qua Thời Gian</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="nav">
+        <a href="#" class="nav-logo">Nhật<span>.</span>Ký</a>
+        <div class="nav-center">Nhà Thám Hiểm Thế Giới — Nhiếp Ảnh</div>
+        <ul class="nav-links">
+            <li><a href="#gallery">Tác Phẩm</a></li>
+            <li><a href="#story">Câu Chuyện</a></li>
+            <li><a href="#timeline">Dòng Thời Gian</a></li>
+            <li><a href="#philosophy">Triết Lý</a></li>
+            <li><a href="#contact">Liên Hệ</a></li>
+        </ul>
+        <button class="nav-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <div class="mobile-menu">
+        <a href="#gallery">Tác Phẩm</a>
+        <a href="#story">Câu Chuyện</a>
+        <a href="#timeline">Dòng Thời Gian</a>
+        <a href="#philosophy">Triết Lý</a>
+        <a href="#contact">Liên Hệ</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-layer">
+            <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480752581-QQARJ1K42ZSK4N66XJHT/_MGL0983.jpg?format=2000w" alt="Hero" loading="eager">
+        </div>
+        <div class="hero-blur-layer"></div>
+        <div class="hero-glass">
+            <div class="hero-title-block">
+                <p class="hero-eyebrow">Nhật Ký Trực Quan Qua Dòng Thời Gian</p>
+                <h1 class="hero-title">Khoảnh Khắc<br>Định <em>Nghĩa</em><br>Vĩnh Cửu</h1>
+                <p class="hero-subtitle">Ghi lại thi ca của những khoảnh khắc phù du — nơi ánh sáng, bóng tối và cảm xúc giao thoa thành những câu chuyện bất diệt.</p>
+            </div>
+            <div class="hero-side">
+                <div class="hero-scroll"><span>Cuộn</span><div class="hero-scroll-line"></div></div>
+                <div class="hero-counter">001 / 080</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-item">Phong Cảnh <span>✦</span> Chân Dung <span>✦</span> Trên Không <span>✦</span> Đường Phố <span>✦</span> Du Lịch <span>✦</span> Tài Liệu <span>✦</span> Thiên Nhiên <span>✦</span> Kiến Trúc <span>✦</span></div>
+            <div class="marquee-item">Phong Cảnh <span>✦</span> Chân Dung <span>✦</span> Trên Không <span>✦</span> Đường Phố <span>✦</span> Du Lịch <span>✦</span> Tài Liệu <span>✦</span> Thiên Nhiên <span>✦</span> Kiến Trúc <span>✦</span></div>
+        </div>
+    </div>
+
+    <!-- GALLERY ROWS 1 -->
+    <section class="gallery-rows" id="gallery">
+        <div class="gallery-row gallery-row-tall">
+            <div class="gallery-cell wide" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658969922584-9AULC8UERJUU162WSD6Z/3Y2A7360.jpg?format=1500w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Chân Trời Bất Tận</h4><span>Việt Nam — 2023</span></div>
+            </div>
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1691810271409-JHVMLADCURREA1TQNCUG/_K1A1874.jpg?format=1000w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Thế Giới Nội Tâm</h4><span>Việt Nam — 2022</span></div>
+            </div>
+            <div class="gallery-cell narrow" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243394193-IPFPU1RX6N6LM6VEBMO4/3Y2A0653.jpg?format=600w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Suy Tư</h4><span>Việt Nam — 2022</span></div>
+            </div>
+        </div>
+        <div class="gallery-row gallery-row-medium">
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480735810-2DGGMT1W555RBR2QU95P/DJI_0841.jpg?format=1500w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Góc Nhìn Từ Trên Cao</h4><span>Việt Nam — 2023</span></div>
+            </div>
+            <div class="gallery-cell wide" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658969869773-78PLOB9N3H9238THNY2D/3Y2A9087.jpg?format=1500w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Buổi Sáng Im Lặng</h4><span>Việt Nam — 2022</span></div>
+            </div>
+        </div>
+        <div class="gallery-row gallery-row-short">
+            <div class="gallery-cell narrow" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243579053-0DXUX93MTFJKPP4TPJ4E/3Y2A3613.jpg?format=600w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Chân Dung</h4><span>Việt Nam — 2022</span></div>
+            </div>
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716518180127-XE6VADDXLDCYRJF3AA5O/3Y2A1976+%286%29.jpg?format=1000w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Nghiên Cứu Chân Dung</h4><span>Việt Nam — 2024</span></div>
+            </div>
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716518263994-WFSUV2W21SUVJEW8YL79/3Y2A1115+%283%29.jpg?format=1000w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Phong Cảnh Đô Thị</h4><span>Việt Nam — 2024</span></div>
+            </div>
+            <div class="gallery-cell narrow" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658969850342-KROB0BP8HVIEB7WZN0JF/0K1A9746+%281%29.jpg?format=600w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Cô Đơn</h4><span>Việt Nam — 2022</span></div>
+            </div>
+        </div>
+        <div class="gallery-row gallery-row-tall">
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243338725-QVE1H5CD3WRZOCSJO1T7/_K1A6645.jpg?format=1500w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Nhịp Đập Thành Phố</h4><span>Việt Nam — 2023</span></div>
+            </div>
+            <div class="gallery-cell wide" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480765827-KSPESO9S3C2AP3912I26/3Y2A3911.jpg?format=1500w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Khát Vọng Lang Thang</h4><span>Việt Nam — 2023</span></div>
+            </div>
+        </div>
+        <div class="gallery-row gallery-row-medium">
+            <div class="gallery-cell wide" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658969892939-G9RFDI4JPDGJA6FD2B23/3Y2A2802+%282%29.jpg?format=1500w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Giấc Mơ Cao Nguyên</h4><span>Việt Nam — 2022</span></div>
+            </div>
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716519071498-H7JLHKBSSURGTJUYE3J7/_C963063+%281%29.jpg?format=1000w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Giờ Vàng</h4><span>Việt Nam — 2024</span></div>
+            </div>
+            <div class="gallery-cell narrow" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1691810262741-9C11DENYSJF7JXZQTH9O/_K1A0176.jpg?format=600w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Chân Dung</h4><span>Việt Nam — 2022</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED STORY -->
+    <section class="featured-section" id="story">
+        <div class="featured-bg"><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243357404-BLKPEM0YZ8ETAZCCNGPY/_K1A9611.jpg?format=1500w" alt="BG" loading="lazy"></div>
+        <div class="featured-glass">
+            <div class="featured-image-frame"><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243357404-BLKPEM0YZ8ETAZCCNGPY/_K1A9611.jpg?format=1000w" alt="Featured" loading="lazy"></div>
+            <div class="featured-text">
+                <div class="featured-label">Ý Nghĩa Sâu Sắc — Câu Chuyện Thị Giác</div>
+                <blockquote class="featured-quote">Mỗi bức ảnh là một cuộc chiến giữa ánh sáng và thời gian — và trong khoảnh khắc quyết định ấy, sự vĩnh hằng được sinh ra.</blockquote>
+                <p class="featured-desc">Nhiếp ảnh không chỉ là ghi lại những gì mắt thấy. Đó là khám phá những gì trái tim cảm nhận. Mỗi khung hình là giao điểm của hiện tại và ký ức, một cây cầu giữa hữu hình và vô hình.</p>
+                <div class="featured-stats">
+                    <div class="featured-stat"><div class="featured-stat-value">8+</div><div class="featured-stat-label">Năm</div></div>
+                    <div class="featured-stat"><div class="featured-stat-value">12</div><div class="featured-stat-label">Quốc Gia</div></div>
+                    <div class="featured-stat"><div class="featured-stat-value">200+</div><div class="featured-stat-label">Câu Chuyện</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE 2 -->
+    <div class="marquee-section">
+        <div class="marquee-track" style="animation-direction: reverse;">
+            <div class="marquee-item">Việt Nam <span>◆</span> Bhutan <span>◆</span> Paris <span>◆</span> Nepal <span>◆</span> Nhật Bản <span>◆</span> Campuchia <span>◆</span> Thái Lan <span>◆</span> Myanmar <span>◆</span></div>
+            <div class="marquee-item">Việt Nam <span>◆</span> Bhutan <span>◆</span> Paris <span>◆</span> Nepal <span>◆</span> Nhật Bản <span>◆</span> Campuchia <span>◆</span> Thái Lan <span>◆</span> Myanmar <span>◆</span></div>
+        </div>
+    </div>
+
+    <!-- MASONRY GRID -->
+    <section class="masonry-section">
+        <div class="masonry-header">
+            <h2>Khoảnh Khắc <em>Tuyển Chọn</em></h2>
+            <p>Tác Phẩm Tiêu Biểu — 2019 / 2024</p>
+        </div>
+        <div class="masonry-grid">
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658970031983-3YARNEOGJOOFM5FHF27T/3Y2A3200+%282%29.jpg?format=1000w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Thung Lũng Giấc Mơ</h5><span>Phong Cảnh</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658969969878-9I8ODSBD244WOAZGIXF7/0K1A0931+%281%29.jpg?format=750w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Sương Mai</h5><span>Phong Cảnh</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658969988803-9AP3LCF3ADUYHA130IX2/DJI_0105+%282%29.jpg?format=1000w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Phía Trên Đám Mây</h5><span>Trên Không</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243477303-LOR59XT7QO8WFP0RO0IV/3Y2A0921.jpg?format=750w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Nhịp Đô Thị</h5><span>Đường Phố</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243568981-G8KH00NNWAF6ET9SMWXX/3Y2A2725.jpg?format=600w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Chuyện Chợ</h5><span>Đường Phố</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243661618-NA5ICO0TBVYVRBGYQ516/3Y2A6673.jpg?format=600w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Lối Hoàng Hôn</h5><span>Phong Cảnh</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658970048210-VP4QWCH528CS9DHCREN7/0K1A1017+%282%29.jpg?format=750w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Từ Trên Cao</h5><span>Trên Không</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1691810333970-LV4FWH1B9N6ETFD74QOW/3Y2A0652+%281%29.jpg?format=1000w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Vĩnh Cửu</h5><span>Chân Dung</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1691810343917-DS0RGNLJDWI57CTJ3VR7/3Y2A0899+%282%29.jpg?format=750w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Ánh Sáng Bình Minh</h5><span>Phong Cảnh</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243394193-IPFPU1RX6N6LM6VEBMO4/3Y2A0653.jpg?format=600w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Ánh Nhìn</h5><span>Chân Dung</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658969907855-DEO0CB4G1Q6JBQTPDJWA/DJI_0229+%283%29.jpg?format=1000w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Đại Địa Thảm</h5><span>Trên Không</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658969938538-VBHTIM3JSYOKJUX6RENQ/3Y2A6808.jpg?format=750w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Bình Minh Sương Mù</h5><span>Phong Cảnh</span></div></div></div>
+            <div class="mg-item" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480711550-O4A1CC6VHFGNR6K54HN7/3Y2A4312.jpg?format=1500w" alt="Gallery" loading="lazy"><div class="mg-item-overlay"><div><h5>Ánh Sáng & Bóng Tối</h5><span>Phong Cảnh</span></div></div></div>
+        </div>
+    </section>
+
+    <!-- GALLERY ROWS 2 -->
+    <section class="gallery-rows">
+        <div class="gallery-row gallery-row-tall">
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480773265-N5G3RNONGRLIYC0ORIA4/3Y2A6535.jpg?format=1500w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Con Đường Im Lặng</h4><span>Việt Nam — 2023</span></div>
+            </div>
+            <div class="gallery-cell wide" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480750732-5YZGUJTLMYZXYGPH0Y9K/3Y2A0316.jpg?format=1500w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Sương Núi</h4><span>Việt Nam — 2023</span></div>
+            </div>
+        </div>
+        <div class="gallery-row gallery-row-medium">
+            <div class="gallery-cell narrow" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243622833-VDTRSUPNTDPKPA681JKH/3Y2A5588.jpg?format=600w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Thẳng Đứng</h4><span>Việt Nam</span></div>
+            </div>
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1691810955767-OV4B0KA94EHFLKM93F51/3Y2A9401+%282%29.jpg?format=1000w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Khoảnh Khắc Thanh Bình</h4><span>Việt Nam — 2022</span></div>
+            </div>
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716519076174-UU6N164YTVGD3EWGT4A5/3Y2A2857+%284%29.jpg?format=1000w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Vòng Tay Thiên Nhiên</h4><span>Việt Nam — 2024</span></div>
+            </div>
+        </div>
+        <div class="gallery-row gallery-row-short">
+            <div class="gallery-cell" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243646941-G74E9OVWM5D5C3ABGK2N/3Y2A5685.jpg?format=1000w" alt="Gallery" loading="lazy"><div class="gallery-cell-info"><h4>Hoàng Hôn</h4><span>Việt Nam</span></div></div>
+            <div class="gallery-cell" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243510058-9G6T1EKNX9KWRA7LIYLP/3Y2A1656.jpg?format=1000w" alt="Gallery" loading="lazy"><div class="gallery-cell-info"><h4>Hành Trình</h4><span>Việt Nam</span></div></div>
+            <div class="gallery-cell" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1678243485528-TTDRQYHC6GN496G4SYT0/3Y2A0973.jpg?format=1000w" alt="Gallery" loading="lazy"><div class="gallery-cell-info"><h4>Lối Đi</h4><span>Việt Nam</span></div></div>
+            <div class="gallery-cell" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716518185631-UY5TWFPY3UOMDD4CTRPI/3Y2A0154+%281%29.jpg?format=1000w" alt="Gallery" loading="lazy"><div class="gallery-cell-info"><h4>Chuyện Phố</h4><span>Việt Nam — 2024</span></div></div>
+        </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="philosophy-section" id="philosophy">
+        <div class="philosophy-bg">CẢM NHẬN</div>
+        <div class="philosophy-content">
+            <div class="philosophy-label">Triết Lý</div>
+            <p class="philosophy-quote">"Tôi không chụp ảnh để ghi lại. Tôi chụp ảnh để <em>cảm nhận</em>. Mỗi khung hình là một sự thiền định — cuộc trò chuyện thầm lặng giữa thế giới và tâm hồn tôi."</p>
+            <div class="philosophy-author">— Nhật Ký Của Nhiếp Ảnh Gia</div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline-section" id="timeline">
+        <div class="timeline-header">
+            <h2>Hành Trình <em>Qua Thời Gian</em></h2>
+            <p>Mỗi khung hình là một chương trong nhật ký trực quan — những khoảnh khắc được lưu giữ từ dòng sông thời gian bất tận.</p>
+        </div>
+        <div class="timeline-track">
+            <div class="timeline-entry" data-tl-gallery='["https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716519071498-H7JLHKBSSURGTJUYE3J7/_C963063+%281%29.jpg?format=1500w","https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716518180127-XE6VADDXLDCYRJF3AA5O/3Y2A1976+%286%29.jpg?format=1500w","https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716518263994-WFSUV2W21SUVJEW8YL79/3Y2A1115+%283%29.jpg?format=1500w","https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716519076174-UU6N164YTVGD3EWGT4A5/3Y2A2857+%284%29.jpg?format=1500w","https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716518185631-UY5TWFPY3UOMDD4CTRPI/3Y2A0154+%281%29.jpg?format=1500w"]' data-tl-title="Biên Niên Ký Giờ Vàng — 2024" data-tl-location="Việt Nam, Đông Nam Á">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year-label">2024</div>
+                <div class="timeline-image"><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1716519071498-H7JLHKBSSURGTJUYE3J7/_C963063+%281%29.jpg?format=1000w" alt="Timeline" loading="lazy"></div>
+                <div class="timeline-text">
+                    <h3>Biên Niên Ký Giờ Vàng</h3>
+                    <p>Loạt ảnh ghi lại trong những giờ phút kỳ diệu — khi thế giới nín thở giữa ngày và đêm. Mỗi khung hình là một bài thiền về vô thường.</p>
+                    <div class="tl-location">Việt Nam, Đông Nam Á</div>
+                </div>
+            </div>
+            <div class="timeline-entry" data-tl-gallery='["https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480765827-KSPESO9S3C2AP3912I26/3Y2A3911.jpg?format=1500w","https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480750732-5YZGUJTLMYZXYGPH0Y9K/3Y2A0316.jpg?format=1500w","https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480773265-N5G3RNONGRLIYC0ORIA4/3Y2A6535.jpg?format=1500w","https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480735810-2DGGMT1W555RBR2QU95P/DJI_0841.jpg?format=1500w","https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1658969892939-G9RFDI4JPDGJA6FD2B23/3Y2A2802+%282%29.jpg?format=1500w"]' data-tl-title="Nhật Ký Lang Thang — 2023" data-tl-location="Cao Nguyên Trung Phần, Việt Nam">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year-label">2023</div>
+                <div class="timeline-image"><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1710480765827-KSPESO9S3C2AP3912I26/3Y2A3911.jpg?format=1000w" alt="Timeline" loading="lazy"></div>
+                <div class="timeline-text">
+                    <h3>Nhật Ký Lang Thang</h3>
+                    <p>Rong ruổi trên những con đường núi và lối mòn bị lãng quên. Chiếc máy ảnh trở thành extension của đôi mắt, ghi lại những gì ngôn từ không thể diễn tả.</p>
+                    <div class="tl-location">Cao Nguyên Trung Phần, Việt Nam</div>
+                </div>
+            </div>
+            <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year-label">2022</div>
+                <div class="timeline-image" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1691810955767-OV4B0KA94EHFLKM93F51/3Y2A9401+%282%29.jpg?format=1000w" alt="Timeline" loading="lazy"></div>
+                <div class="timeline-text">
+                    <h3>Những Khám Phá Thầm Lặng</h3>
+                    <p>Khám phá vẻ đẹp trong sự tĩnh lặng. Phơi sáng dài, kiên nhẫn chờ đợi, và phần thưởng là ánh sáng vẽ câu chuyện trên cảm biến.</p>
+                    <div class="tl-location">Việt Nam</div>
+                </div>
+            </div>
+            <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year-label">2020</div>
+                <div class="timeline-image" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1587025023042-JNZMCURSXDMS63PBKHNA/061A0342-01+%281%29.jpg?format=1000w" alt="Timeline" loading="lazy"></div>
+                <div class="timeline-text">
+                    <h3>Thế Giới Chuyển Động</h3>
+                    <p>Trước khi thế giới dừng lại, có sự chuyển động — bất tận, hỗn loạn, đẹp đẽ. Đường phố sống động với những câu chuyện chờ được ghi lại.</p>
+                    <div class="tl-location">Châu Á</div>
+                </div>
+            </div>
+            <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year-label">2019</div>
+                <div class="timeline-image" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1587025132634-WO8XX6E6AHJJKWS99I9N/Paris12_zin-01.jpeg?format=1000w" alt="Timeline" loading="lazy"></div>
+                <div class="timeline-text">
+                    <h3>Ánh Sáng Paris</h3>
+                    <p>Thành phố ánh sáng qua lăng kính của sự cô độc. Những viên đá cuội, quán cà phê, và điệu nhảy bất diệt của bóng đổ trên những bức tường cổ.</p>
+                    <div class="tl-location">Paris, France</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY ROWS 3 -->
+    <section class="gallery-rows">
+        <div class="gallery-row gallery-row-medium">
+            <div class="gallery-cell wide" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1587025171261-KFRWG7M9QPG6RQAFZZRZ/061A9844-01+%281%29.jpg?format=1500w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Hành Lang Vô Tận</h4><span>Châu Á — 2020</span></div>
+            </div>
+            <div class="gallery-cell" data-lb>
+                <img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1587024966326-RD07VHV546NP53J2AN49/_MG_1534-01.jpeg?format=1000w" alt="Gallery" loading="lazy">
+                <div class="gallery-cell-info"><h4>Bến Nước</h4><span>Châu Á — 2020</span></div>
+            </div>
+        </div>
+        <div class="gallery-row gallery-row-short">
+            <div class="gallery-cell" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1587024309222-3O85BGKEM5OO2E71EHTS/gangtay+%2810%29.jpg?format=750w" alt="Gallery" loading="lazy"><div class="gallery-cell-info"><h4>Găng Tay</h4><span>Việt Nam</span></div></div>
+            <div class="gallery-cell" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1587024313230-BVLZ0R4JJAME53HASCLJ/tulansystem+%28121%29.jpg?format=750w" alt="Gallery" loading="lazy"><div class="gallery-cell-info"><h4>Hệ Thống Tủa Làn</h4><span>Việt Nam</span></div></div>
+            <div class="gallery-cell" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1587024549953-FNH5IJKVTPNAW55QOSFV/Paris7_zing+%281%29.jpg?format=750w" alt="Gallery" loading="lazy"><div class="gallery-cell-info"><h4>Paris</h4><span>France</span></div></div>
+            <div class="gallery-cell narrow" data-lb><img src="https://images.squarespace-cdn.com/content/v1/5e5cc1e3031e1c7a03081320/1587025000841-X1JOBXMDL5O3DBWZS2EK/061A7724-01-01+%281%29.jpg?format=400w" alt="Gallery" loading="lazy"><div class="gallery-cell-info"><h4>Dọc</h4><span>Châu Á</span></div></div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <!-- <section class="contact-section" id="contact">
+        <div class="contact-inner">
+            <div class="contact-left">
+                <h2>Cùng Nhau <em>Sáng Tạo</em></h2>
+                <p>Dù là hợp tác, đặt hàng, hay đơn giản là cùng chia sẻ niềm đam mê kể chuyện bằng hình ảnh — tôi rất muốn nghe từ bạn.</p>
+                <div class="contact-detail">
+                    <div class="contact-detail-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                    <div class="contact-detail-text"><a href="mailto:hello@nhật ký.com">hello@nhatky.com</a></div>
+                </div>
+                <div class="contact-detail">
+                    <div class="contact-detail-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                    <div class="contact-detail-text">Thành Phố Hồ Chí Minh, Việt Nam</div>
+                </div>
+                <div class="contact-detail">
+                    <div class="contact-detail-icon"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
+                    <div class="contact-detail-text"><a href="#">@nhatky</a></div>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <div class="form-field"><input type="text" placeholder="Họ Tên" required></div>
+                    <div class="form-field"><input type="email" placeholder="Email" required></div>
+                    <div class="form-field"><input type="text" placeholder="Tiêu Đề"></div>
+                    <div class="form-field"><textarea placeholder="Lời Nhắn" required></textarea></div>
+                    <button type="submit" class="form-submit">Gửi Tin Nhắn</button>
+                </form>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-logo">Nhật<span>.</span>Ký</div>
+        <div class="footer-social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+        </div>
+        <div class="footer-copy">© 2026 Hieu Hoang Copyright. Bảo lưu mọi quyền.</div>
+    </footer>
+
+    <!-- TIMELINE 3D GALLERY POPUP -->
+    <div class="timeline-gallery-popup" id="timelineGalleryPopup">
+        <button class="timeline-gallery-popup-close" id="timelineGalleryClose">
+            <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="timeline-gallery-main" id="timelineGalleryMain">
+            <button class="timeline-gallery-main-nav timeline-gallery-main-prev" id="timelineGalleryPrev">
+                <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <img src="" alt="Timeline Gallery" id="timelineGalleryImg">
+            <button class="timeline-gallery-main-nav timeline-gallery-main-next" id="timelineGalleryNext">
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+            <div class="timeline-gallery-info" id="timelineGalleryInfo">
+                <h4 id="timelineGalleryTitle"></h4>
+                <span id="timelineGalleryLocation"></span>
+            </div>
+        </div>
+        <div class="timeline-gallery-strip" id="timelineGalleryStrip"></div>
+        <div class="timeline-gallery-counter" id="timelineGalleryCounter"></div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox">
+        <button class="lightbox-close"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+        <button class="lightbox-nav lb-prev"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <img src="" alt="Lightbox">
+        <button class="lightbox-nav lb-next"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
+        <div class="lightbox-counter"></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
